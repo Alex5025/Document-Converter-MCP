@@ -1,0 +1,44 @@
+{
+  "name": "document-converter-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for converting between Markdown and Word documents using pandoc",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "document-converter-mcp-server": "./dist/index.js"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE",
+    "package.json"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch & node --watch dist/index.js",
+    "clean": "rm -rf dist",
+    "rebuild": "npm run clean && npm run build",
+    "prepack": "npm run rebuild",
+    "pack": "npm pack",
+    "test": "node test-conversion.js",
+    "test:mcp": "node simulate-mcp-client.js",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "pandoc",
+    "markdown",
+    "word",
+    "document-conversion"
+  ],
+  "author": "Alex",
+  "license": "MIT"
+}

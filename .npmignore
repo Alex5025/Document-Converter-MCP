@@ -1,0 +1,42 @@
+# 開發相關檔案
+src/
+tsconfig.json
+.gitignore
+*.ts
+
+# 測試檔案
+test-*.js
+simulate-*.js
+*.test.js
+
+# 文件檔案（範例）
+*.md
+*.docx
+!README.md
+
+# 配置檔案
+mcp-config.json
+mcp-service.sh
+install.sh
+
+# 日誌檔案
+*.log
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 編輯器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+
+# 其他
+*.tgz

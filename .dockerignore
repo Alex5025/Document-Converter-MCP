@@ -1,0 +1,46 @@
+# 忽略的檔案和目錄
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 開發檔案
+src/
+tsconfig.json
+*.ts
+*.test.js
+test-*.js
+simulate-*.js
+
+# 文件檔案（範例）
+*.md
+*.docx
+!README.md
+
+# 配置檔案
+mcp-config.json
+mcp-service.sh
+install.sh
+build-package.sh
+
+# 日誌檔案
+*.log
+
+# Git
+.git/
+.gitignore
+
+# 編輯器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+
+# 其他
+*.tgz
+Dockerfile
+.dockerignore

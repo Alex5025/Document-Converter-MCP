@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "document-converter": {
+      "command": "node",
+      "args": ["/Users/alex/MCP_test/dist/index.js"],
+      "env": {}
+    }
+  }
+}
